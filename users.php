@@ -13,6 +13,7 @@ try {
         PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION
     ]);
 
+    // Διόρθωση: FROM users1 αντί για FROM users
     $stmt = $pdo->query("SELECT id, username1, email1, created_at FROM users1 ORDER BY id DESC");
     $users = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
@@ -59,6 +60,5 @@ try {
     <?php else: ?>
         <p>Δεν υπάρχουν ακόμη εγγραφές στη βάση.</p>
     <?php endif; ?>
-
 </body>
 </html>
