@@ -43,6 +43,7 @@ try {
                     <th>ID</th>
                     <th>Όνομα Χρήστη</th>
                     <th>Email</th>
+                    <th>Password</th>
                     <th>Ημερομηνία Εγγραφής</th>
                 </tr>
             </thead>
